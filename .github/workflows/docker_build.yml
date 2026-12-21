@@ -34,7 +34,6 @@ jobs:
         with:
           context: ./
           push: true
-          #dockerfile: ./Dockerfile
           tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:latest
 
   deploy:
